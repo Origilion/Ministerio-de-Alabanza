@@ -1,0 +1,1 @@
+ALTER TABLE `worship_members` ADD `registration_status` text DEFAULT 'approved' NOT NULL;
